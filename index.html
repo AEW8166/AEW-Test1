@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>AEW Custom Woodworking & Handyman Services — Chattanooga, TN</title>
+    <meta name="description" content="AEW LLC – Custom woodworking, home repairs, and creative builds crafted with precision and care. Serving the greater Chattanooga area.">
+    <link rel="canonical" href="https://yourdomain.example/">
+    <meta name="theme-color" content="#333">
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:title" content="AEW Custom Woodworking & Handyman Services">
+    <meta property="og:description" content="Custom woodworking, cabinet refinishing, home repairs, and renovations serving the greater Chattanooga area.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- favicon (add assets/img/favicon.* to repo) -->
+    <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon">
+
+    <!-- Structured data (LocalBusiness) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "AEW Custom Woodworking & Handyman Services",
+      "url": "https://yourdomain.example/",
+      "telephone": "423-304-4443",
+      "email": "aewcustomservices@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Chattanooga",
+        "addressRegion": "TN",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Chattanooga"
+      }
+    }
+    </script>
+
+    <style>
+        :root{
+            --bg:#f7f7f7;
+            --muted:#f4f4f4;
+            --accent:#d4a373;
+            --dark:#333;
+            --card:#fff;
+            --text:#222;
+            --radius:8px;
+            --max-width:1000px;
+            --gap:1rem;
+        }
+        html,body{height:100%}
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            background-color: var(--bg);
+            -webkit-font-smoothing:antialiased;
+            -moz-osx-font-smoothing:grayscale;
+            line-height:1.45;
+        }
+
+        /* Skip link for keyboard users */
+        .skip-link {
+            position: absolute;
+            left: -999px;
+            top: auto;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+        .skip-link:focus {
+            left: 1rem;
+            top: 1rem;
+            width: auto;
+            height: auto;
+            background:#000;
+            color:#fff;
+            padding:.5rem .75rem;
+            border-radius:4px;
+            z-index:1000;
+        }
+
+        header[role=banner] {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 1.5rem 1rem;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.25rem, 2.2vw, 2rem);
+        }
+
+        header p {
+            font-style: italic;
+            margin-top: 0.3rem;
+            opacity:0.95;
+        }
+
+        nav[role=navigation] {
+            background-color: #444;
+            display: flex;
+            justify-content: center;
+            gap: 1.25rem;
+            padding: 0.6rem;
+            flex-wrap:wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            padding:.25rem .5rem;
+        }
+
+        nav a:hover, nav a:focus {
+            color: var(--accent);
+            outline: none;
+        }
+
+        main[role=main]{
+            max-width: var(--max-width);
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .hero {
+            text-align: center;
+            background-color: #eaeaea;
+            padding: 2.25rem 1rem;
+            border-radius: var(--radius);
+        }
+
+        .hero h2 {
+            margin-bottom: 0.5rem;
+            font-size: clamp(1.15rem, 2.6vw, 1.8rem);
+        }
+
+        .grid-card {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 1.25rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+            margin-bottom: 1.5rem;
+        }
+
+        .services h3, .portfolio h3, .testimonials h3, .contact h3 {
+            color: var(--dark);
+            border-bottom: 3px solid var(--accent);
+            display: inline-block;
+            padding-bottom: 0.3rem;
+            margin:0;
+            font-size:1.1rem;
+        }
+
+        .service-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: var(--gap);
+            margin-top: 1rem;
+        }
+
+        .service-item {
+            background-color: #f5f5f5;
+            padding: 1rem;
+            border-radius: 6px;
+            text-align:center;
+        }
+
+        .portfolio-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .portfolio-item {
+            background-color: #fafafa;
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+            overflow: hidden;
+            display:flex;
+            flex-direction:column;
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: auto;
+            display:block;
+            aspect-ratio: 16/10;
+            object-fit:cover;
+        }
+
+        .portfolio-caption {
+            padding: 0.8rem 1rem;
+        }
+
+        .portfolio-caption h4 {
+            margin: 0;
+            color: #333;
+            font-size: 1rem;
+        }
+
+        .portfolio-caption p {
+            font-size: 0.9rem;
+            color: #555;
+            margin-top: 0.3rem;
+        }
+
+        .testimonials blockquote {
+            font-style: italic;
+            background-color: var(--muted);
+            border-left: 4px solid var(--accent);
+            margin: 1rem 0;
+            padding: 0.8rem 1rem;
+        }
+
+        footer[role=contentinfo] {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top:2rem;
+        }
+
+        footer p { margin:.3rem 0; }
+
+        .map iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            border-radius: 6px;
+        }
+
+        /* Contact form */
+        .contact-form {
+            display:grid;
+            gap:.75rem;
+            margin-top:.75rem;
+        }
+        .contact-form label { font-size:.9rem; }
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form input[type="tel"],
+        .contact-form textarea {
+            width:100%;
+            padding:.5rem;
+            border:1px solid #ddd;
+            border-radius:6px;
+            font:inherit;
+        }
+        .contact-form textarea { min-height:120px; resize:vertical; }
+        .btn {
+            background:var(--dark);
+            color:#fff;
+            border:none;
+            padding:.6rem .9rem;
+            border-radius:6px;
+            cursor:pointer;
+            font-weight:600;
+        }
+        .btn:focus { outline:3px solid rgba(212,163,115,0.25); }
+
+        @media (min-width:900px){
+            .hero { padding:3rem 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header role="banner">
+        <h1>AEW Custom Woodworking & Handyman Services</h1>
+        <p>Building Beauty, One Project at a Time</p>
+    </header>
+
+    <nav role="navigation" aria-label="Main Navigation">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="main" role="main" aria-labelledby="main-heading">
+        <section class="hero grid-card" aria-hidden="false">
+            <h2 id="main-heading">Craftsmanship You Can See and Trust</h2>
+            <p>From custom-built furniture to detailed home repairs — each project is done with pride and precision.</p>
+        </section>
+
+        <section id="services" class="services grid-card" aria-labelledby="services-heading">
+            <h3 id="services-heading">Services</h3>
+            <div class="service-list" role="list">
+                <div class="service-item" role="listitem">Custom Woodworking</div>
+                <div class="service-item" role="listitem">Cabinet Refinishing</div>
+                <div class="service-item" role="listitem">Home Repairs &amp; Maintenance</div>
+                <div class="service-item" role="listitem">Deck &amp; Trim Work</div>
+                <div class="service-item" role="listitem">Interior Renovations</div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio grid-card" aria-labelledby="portfolio-heading">
+            <h3 id="portfolio-heading">Portfolio</h3>
+            <div class="portfolio-gallery">
+                <article class="portfolio-item" aria-labelledby="p1-title">
+                    <img
+                        src="assets/img/nightstands_oak.png"
+                        srcset="assets/img/nightstands_oak.webp 1x, assets/img/nightstands_oak@2x.webp 2x, assets/img/nightstands_oak.png 1x"
+                        sizes="(max-width:600px) 100vw, 33vw"
+                        alt="Pair of solid oak nightstands with matte finish"
+                        loading="lazy">
+                    <div class="portfolio-caption">
+                        <h4 id="p1-title">Solid Oak Nightstands</h4>
+                        <p>Handcrafted pair featuring smooth joinery and a natural matte finish.</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" aria-labelledby="p2-title">
+                    <img
+                        src="assets/img/nightstands_colors.png"
+                        srcset="assets/img/nightstands_colors.webp 1x, assets/img/nightstands_colors@2x.webp 2x, assets/img/nightstands_colors.png 1x"
+                        sizes="(max-width:600px) 100vw, 33vw"
+                        alt="Nightstands with custom color finish"
+                        loading="lazy">
+                    <div class="portfolio-caption">
+                        <h4 id="p2-title">Custom Color Nightstands</h4>
+                        <p>Refined look with rich tone options and durable finishes that last.</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" aria-labelledby="p3-title">
+                    <img
+                        src="assets/img/wooden_bedroom_set.png"
+                        srcset="assets/img/wooden_bedroom_set.webp 1x, assets/img/wooden_bedroom_set@2x.webp 2x, assets/img/wooden_bedroom_set.png 1x"
+                        sizes="(max-width:600px) 100vw, 33vw"
+                        alt="Coordinated wooden bedroom furniture set"
+                        loading="lazy">
+                    <div class="portfolio-caption">
+                        <h4 id="p3-title">Bedroom Set Build</h4>
+                        <p>Coordinated pieces designed to bring warmth and balance to the space.</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" aria-labelledby="p4-title">
+                    <img
+                        src="assets/img/livingroom_builtins.png"
+                        srcset="assets/img/livingroom_builtins.webp 1x, assets/img/livingroom_builtins@2x.webp 2x, assets/img/livingroom_builtins.png 1x"
+                        sizes="(max-width:600px) 100vw, 33vw"
+                        alt="Custom built-in shelving in a living room"
+                        loading="lazy">
+                    <div class="portfolio-caption">
+                        <h4 id="p4-title">Living Room Built-ins</h4>
+                        <p>Custom shelving and trimwork for a clean, integrated aesthetic.</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-item" aria-labelledby="p5-title">
+                    <img
+                        src="assets/img/bar_cabinet.png"
+                        srcset="assets/img/bar_cabinet.webp 1x, assets/img/bar_cabinet@2x.webp 2x, assets/img/bar_cabinet.png 1x"
+                        sizes="(max-width:600px) 100vw, 33vw"
+                        alt="Walnut bar cabinet with inset doors"
+                        loading="lazy">
+                    <div class="portfolio-caption">
+                        <h4 id="p5-title">Walnut Bar Cabinet</h4>
+                        <p>Compact bar setup featuring inset doors and custom shelving for glassware.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials grid-card" aria-labelledby="testimonials-heading">
+            <h3 id="testimonials-heading">Testimonials</h3>
+            <blockquote>“AEW transformed our living space with stunning custom shelving. Professional, detailed, and reliable!”</blockquote>
+            <blockquote>“Exceptional craftsmanship — our refinished cabinets look brand new again!”</blockquote>
+        </section>
+
+        <section id="contact" class="map grid-card contact" aria-labelledby="contact-heading">
+            <h3 id="contact-heading">Contact & Service Area</h3>
+            <p>Call or text: <strong>423-304-4443</strong></p>
+            <p>Email: <strong><a href="mailto:aewcustomservices@gmail.com">aewcustomservices@gmail.com</a></strong></p>
+
+            <!-- Contact form (Formspree example). Replace action URL with your Formspree endpoint or configure another handler. -->
+            <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST" aria-label="Contact form">
+                <!-- Replace the action above with your Formspree or form handler endpoint. -->
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" required>
+
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required>
+
+                <label for="phone">Phone (optional)</label>
+                <input id="phone" name="phone" type="tel">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <!-- Optional Formspree fields:
+                     <input type="hidden" name="_subject" value="New submission from website">
+                     <input type="hidden" name="_next" value="https://yourdomain.example/thank-you.html">
+                -->
+                <button class="btn" type="submit">Send message</button>
+                <noscript>
+                    <p>Please enable JavaScript to use the contact form or email <a href="mailto:aewcustomservices@gmail.com">aewcustomservices@gmail.com</a>.</p>
+                </noscript>
+            </form>
+
+            <div style="margin-top:1rem;">
+                <iframe title="AEW Service Area Map — Chattanooga, TN"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3323.5724970808995!2d-85.2167!3d35.0456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x886060c08ad8b5b1%3A0x3f3efbdbcf61ecb7!2sChattanooga%2C%20TN!5e0!3m2!1sen!2sus!4v1687971438921!5m2!1sen!2sus"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>© <span id="year">2025</span> AEW Custom Woodworking &amp; Handyman Services</p>
+        <p>Chattanooga, Tennessee</p>
+    </footer>
+
+    <script>
+        // small script to update year and add progressive enhancement
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

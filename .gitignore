@@ -1,0 +1,12 @@
+# Node / tooling
+node_modules/
+.DS_Store
+*.log
+
+# Images export (we'll store optimized images in assets/img/)
+assets/img/*.psd
+assets/img/*.xcf
+
+# Editor
+.vscode/
+.idea/
